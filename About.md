@@ -36,7 +36,7 @@ https://chatfuel.com/
 
 **Resources/Info: **
 
-http://www.houstonchronicle.com/news/houston-texas/houston/article/Decline-in-protective-orders-alarms-domestic-5744819.php 
+[Office of the Harris County District Attorney - How to get a protective order](https://app.dao.hctx.net/HelpingVictims/FamilyCriminalLaw.aspx)
 
 http://www.houstontx.gov/police/fvu/po.htm 
 
