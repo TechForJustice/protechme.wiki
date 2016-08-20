@@ -42,6 +42,8 @@ https://chatfuel.com/
 
 [Attorney General of TX- Protective Order Kit](https://texasattorneygeneral.gov/cvs/protective-orders) 
 
+[Protective Order Kit -While these forms are legally valid in all courts, some counties prefer their own forms. ](https://texasattorneygeneral.gov/files/cvs/protectivekit_dv.pdf)
+
 https://www.justex.net/courts/family/CourtSection.aspx?crt=21&sid=382 
 
 http://www.womenslaw.org/laws_state_type.php?id=592&state_code=TX&open_id=11140
