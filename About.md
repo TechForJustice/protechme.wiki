@@ -20,6 +20,8 @@ http://www.houstonchronicle.com/news/houston-texas/houston/article/Decline-in-pr
 
 https://www.chatbots.org/ai_zone/viewthread/492/ 
 
+[Chatbot Design Playbook](https://crew.co/backstage/blog/the-chatbot-design-playbook)
+
 http://venturebeat.com/2016/07/05/chatbot-developers-there-might-be-an-app-for-that/
 
 https://medium.freecodecamp.com/creating-a-chat-bot-42861e6a2acd#.lb791uq7r 
