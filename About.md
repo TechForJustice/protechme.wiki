@@ -14,6 +14,8 @@ http://www.hawc.org/en/our-services/counseling-services/
 
 http://www.seattletimes.com/education-lab/you-are-more-than-your-mistakes-teachers-get-at-roots-of-bad-behavior/
 
+http://www.houstonchronicle.com/news/houston-texas/houston/article/Decline-in-protective-orders-alarms-domestic-5744819.php 
+
 # Few how tos for myself as I move forward:
 
 https://www.chatbots.org/ai_zone/viewthread/492/ 
@@ -37,8 +39,6 @@ https://chatfuel.com/
 **Resources/Info: **
 
 [Office of the Harris County District Attorney - How to get a protective order](https://app.dao.hctx.net/HelpingVictims/FamilyCriminalLaw.aspx)
-
-http://www.houstontx.gov/police/fvu/po.htm 
 
 https://texasattorneygeneral.gov/cvs/protective-orders 
 
