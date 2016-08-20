@@ -40,7 +40,7 @@ https://chatfuel.com/
 
 [Office of the Harris County District Attorney - How to get a protective order](https://app.dao.hctx.net/HelpingVictims/FamilyCriminalLaw.aspx)
 
-https://texasattorneygeneral.gov/cvs/protective-orders 
+[Attorney General of TX- Protective Order Kit](https://texasattorneygeneral.gov/cvs/protective-orders) 
 
 https://www.justex.net/courts/family/CourtSection.aspx?crt=21&sid=382 
 
