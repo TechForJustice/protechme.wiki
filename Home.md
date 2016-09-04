@@ -1,9 +1,6 @@
-# Welcome to the protechme wiki!
+# Welcome to the ProTechMe wiki!
 
-
-
-
-# Name: ProTechMe 
+**Name:** ProTechMe 
 
 **Personality**: Advocate 
 
